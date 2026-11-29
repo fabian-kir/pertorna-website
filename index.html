@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07090c" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Pertorna is a Mac app that notices the routines in your work and brings you a finished automation to approve. You never describe the process. Bought by the company, owned by the person using it." />
+    <meta property="og:title" content="Pertorna. You have better work to do." />
+    <meta property="og:description" content="A Mac app that notices the routines in your work and offers to take them over. You never describe the process." />
+    <meta property="og:type" content="website" />
+    <title>Pertorna: the Mac app that finds your routine work and offers to take it over</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" href="/fonts/Manrope.ttf" as="font" type="font/ttf" crossorigin />
+  </head>
+  <body>
+    <a class="skip-link" href="#idea">Skip the film</a>
+    <div class="space" aria-hidden="true"><i class="stars stars-far"></i><i class="stars stars-near"></i></div>
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="Pertorna, back to the top"><span class="pebble" aria-hidden="true"></span>Pertorna</a>
+      <nav class="glass nav" aria-label="Main navigation">
+        <a href="#idea">What it is</a><a href="#how">How it works</a><a href="#security">Security</a><a href="#sides">For companies</a><a href="#questions">Questions</a>
+        <a class="nav-contact" href="mailto:fabian@kirschenmann.eu?subject=Let%27s%20talk%20Pertorna">Let's talk</a>
+      </nav>
+    </header>
+    <main>
+      <section class="story" id="story" aria-label="A short 3D film about Luca, a rocket engineer" tabindex="0">
+        <div class="scene-wrap" aria-hidden="true"><canvas id="scene"></canvas></div>
+        <div class="story-shade" aria-hidden="true"></div>
+        <h1 class="sr-only">Pertorna finds the routines in your work and offers to take them over.</h1>
+        <div class="captions">
+          <div class="caption active" data-beat="0">
+            <p class="line">Another day at the office.</p>
+            <p class="line">Luca was hired to be a <em class="mark">rocket engineer</em>.</p>
+          </div>
+          <div class="caption" data-beat="1" aria-hidden="true" inert>
+            <p class="line">Today's task: the <em class="mark">expense report</em>.</p>
+          </div>
+          <div class="caption" data-beat="2" aria-hidden="true" inert>
+            <p class="line">Smart move: Luca asked an AI to do it.</p>
+            <p class="line">It needs everything pasted in <em class="mark bad">by hand</em>.</p>
+          </div>
+          <div class="caption" data-beat="3" aria-hidden="true" inert>
+            <p class="line">So it is copy, paste, repeat.</p>
+          </div>
+          <div class="caption" data-beat="4" aria-hidden="true" inert>
+            <p class="line">Pertorna has seen this routine before.</p>
+          </div>
+          <div class="caption" data-beat="5" aria-hidden="true" inert>
+            <p class="line">Luca said yes.</p>
+            <p class="line">Pertorna did the rest.</p>
+          </div>
+          <div class="caption" data-beat="6" aria-hidden="true" inert>
+            <p class="line">Back to rocket science.</p>
+            <a class="button" href="#idea">See how Pertorna works</a>
+          </div>
+        </div>
+        <a class="chart-note glass" target="_blank" rel="noopener">
+          <strong>Where the working week goes</strong>
+          <span class="chart-rows"></span>
+          <span class="chart-sum"></span>
+          <small>Interaction workers: managers, professionals and other high-skill knowledge workers. McKinsey Global Institute, The social economy, 2012. <u>Open the source</u></small>
+        </a>
+        <div class="film-bar">
+          <div class="film-player glass">
+            <button id="play-toggle" data-state="pause" aria-label="Pause the film">
+              <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="3.6" height="14" rx="1.2" /><rect x="13.9" y="5" width="3.6" height="14" rx="1.2" /></svg>
+              <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.2 5.3a1 1 0 0 1 1.5-.86l10.6 6.7a1 1 0 0 1 0 1.7L9.7 19.56a1 1 0 0 1-1.5-.86z" /></svg>
+              <svg class="icon-replay" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5" /><path d="M4.2 3.6v4.2h4.2" /></svg>
+            </button>
+            <div class="film-parts" role="group" aria-label="Parts of the film"></div>
+          </div>
+          <a class="film-skip glass" href="#idea">Skip the film</a>
+        </div>
+        <p class="film-status sr-only" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="section why" id="idea">
+        <div class="grid">
+          <div class="head">
+            <h2>Pertorna finds the routines in your work and offers to take them over.</h2>
+          </div>
+          <div class="prose">
+            <p>Pertorna is a Mac app that a company gives to its employees. With permission it watches how the work actually happens, across mail, browser, files and apps, recognises what repeats, and brings the person doing it a finished automation to approve. Nobody has to know in advance what could be automated.</p>
+            <p>That is the step most automation fails at. The AI tools are there, and so is the training. But someone still has to notice the routine, describe it step by step, prompt and refine, and in a normal week that looks like more work than the task itself.</p>
+            <p>Pertorna is early. The core and the Mac app run today, and the first test users start in January 2027. <a href="#status">Where we are</a> lists what works and what does not.</p>
+          </div>
+        </div>
+        <a class="week" href="https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-social-economy" target="_blank" rel="noopener" data-workweek>
+          <span class="week-head">
+            <strong class="week-figure">61%</strong>
+            <span class="week-claim">of the working week goes to email, searching and coordination, not to the job itself.</span>
+            <span class="week-source">Source: McKinsey Global Institute, 2012</span>
+          </span>
+          <span class="week-bar" aria-hidden="true"></span>
+          <span class="week-key" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <section class="section base" id="base">
+        <div class="grid">
+          <figure class="strata" data-lean aria-hidden="true">
+            <div class="strata-stack">
+              <div class="plate plate-3" data-tier="3"><span class="pebble pebble-large" data-pebble-slot></span></div>
+              <div class="plate plate-2" data-tier="2"></div>
+              <div class="plate plate-1" data-tier="1"></div>
+            </div>
+          </figure>
+          <div class="copy">
+            <h2>Not the big processes. The hundreds of small ones.</h2>
+            <p class="lead">No transformation project and no big bang. Small wins that compound, and a cost that only grows with the value.</p>
+            <dl class="rules">
+              <div data-tier="1"><dt>A few big processes</dt><dd>On every roadmap. ERP projects, process mining and software robots are built for these.</dd></div>
+              <div data-tier="2"><dt>Team workflows</dt><dd>Someone owns them. Workflow builders cover these, once that someone has described every step.</dd></div>
+              <div data-tier="3"><dt>Hundreds of small routines</dt><dd>On nobody's radar. Each is too small for a project, there are too many to describe one by one, and from the inside they are hard to see: you just do them. We think most of the time still to be won is down here. Pertorna starts here.</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="section how" id="how">
+        <div class="head">
+          <h2>You never describe the process.</h2>
+          <p class="lead">No prompting, no workflow builder, no training. Pertorna does the noticing and the building, and what is left for you is a yes or a no. The aim is work that simply disappears.</p>
+        </div>
+        <div class="grid">
+          <ol class="steps">
+            <li class="step" data-step="1">
+              <h3><button type="button" class="step-head" aria-controls="step-1"><span class="step-index"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12Z" /><circle cx="12" cy="12" r="2.8" /></svg></span><span class="step-name">Observe</span><span class="state state-now">works today</span></button></h3>
+              <div class="step-body" id="step-1"><div><p>Only the apps, mailboxes and folders that were allowed. Pertorna notes which app is in front, which page a tab arrives at and that something was copied, and reads content only where a right allows it. No keystrokes, no screen video, no network traffic. Password managers and sign-in windows can never be put on the list.</p></div></div>
+            </li>
+            <li class="step" data-step="2">
+              <h3><button type="button" class="step-head" aria-controls="step-2"><span class="step-index"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="2.3" /><circle cx="5.5" cy="17.5" r="2.3" /><circle cx="18.5" cy="17.5" r="2.3" /><path d="M10.8 8 6.7 15.5M13.2 8l4.1 7.5M7.8 17.5h8.4" /></svg></span><span class="step-name">Understand</span><span class="state state-dev">in development</span></button></h3>
+              <div class="step-body" id="step-2"><div><p>Pertorna keeps a journal of what happened where, on your Mac, and goes through it once a day. It connects what belongs together across apps: the mail, the page, the spreadsheet, the file. Whatever else happened in between is left out. A routine has to come back on at least three different days before Pertorna says anything.</p></div></div>
+            </li>
+            <li class="step" data-step="3">
+              <h3><button type="button" class="step-head" aria-controls="step-3"><span class="step-index"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="3.5" /><path d="M7.5 10h9M7.5 14h5" /></svg></span><span class="step-name">Propose</span><span class="state state-now">works today</span></button></h3>
+              <div class="step-body" id="step-3"><div><p>One card, when there is something worth saying. It shows the routine step by step: what Pertorna would take over, what stays with you, how often it saw it and what it is still unsure about. You answer with one click. In the test phase the card asks whether this is useful. With the first pilot companies it comes with the automation already built, and your yes switches it on.</p></div></div>
+            </li>
+            <li class="step" data-step="4">
+              <h3><button type="button" class="step-head" aria-controls="step-4"><span class="step-index"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5Z" /></svg></span><span class="step-name">Run</span><span class="state state-next">next, with pilots</span></button></h3>
+              <div class="step-body" id="step-4"><div><p>An approved routine is a fixed program. Wherever the work is predictable it runs without a model, stays inside its rights and its budget, and comes back to you with the exceptions. The engine for these programs runs today. Building them from what Pertorna observed is the next step.</p></div></div>
+            </li>
+          </ol>
+          <div class="stage" data-lean aria-hidden="true">
+            <span class="pebble pebble-back" data-pebble-slot="back"></span>
+            <div class="stage-frames">
+              <div class="stage-frame" data-frame="1">
+                <div class="sheet pane">
+                  <p class="sheet-title">Pertorna may look at</p>
+                  <ul class="sources">
+                    <li class="on"><span>Safari</span><i></i></li>
+                    <li class="on"><span>Apple Mail <small>work mailbox</small></span><i></i></li>
+                    <li class="on"><span>Calendar</span><i></i></li>
+                    <li class="on"><span>Receipts <small>folder</small></span><i></i></li>
+                    <li><span>Messages <small>not allowed</small></span><i></i></li>
+                  </ul>
+                  <p class="sheet-foot">Your IT sets this list. You confirm it once with Touch ID, and again whenever it changes.</p>
+                </div>
+              </div>
+              <div class="stage-frame" data-frame="2">
+                <div class="sheet pane">
+                  <p class="sheet-title">The same route, again</p>
+                  <ol class="routes">
+                    <li><time>3 Nov</time><span>Mail</span><span class="gap"></span><span>Receipts</span><span class="gap"></span><span>Expense form</span></li>
+                    <li><time>11 Nov</time><span>Mail</span><span class="aside">Calendar</span><span>Receipts</span><span class="aside">Web</span><span>Expense form</span></li>
+                    <li><time>18 Nov</time><span>Mail</span><span class="gap"></span><span>Receipts</span><span class="gap"></span><span>Expense form</span></li>
+                  </ol>
+                  <p class="routine"><span>Recognised as one routine</span><strong>File the expense report</strong></p>
+                  <p class="sheet-foot">Seen 3 times this month, once with other things in between</p>
+                </div>
+              </div>
+              <div class="stage-frame on" data-frame="3">
+                <div class="sheet pane proposal">
+                  <div class="proposal-title">File the expense report</div>
+                  <p class="proposal-meta">seen 3 times a month · about 35 min each (estimate)</p>
+                  <ol class="flow">
+                    <li>
+                      <div class="well"><span class="receipts"><i style="--k: 0"><b>Train</b><em>€ 86.40</em></i><i style="--k: 1"><b>Hotel</b><em>€ 214.00</em></i><i style="--k: 2"><b>Taxi</b><em>€ 31.20</em></i><i style="--k: 3"><b>Dinner</b><em>€ 48.90</em></i></span></div>
+                      <span class="flow-number">1</span><strong>Read the receipts</strong><span class="flow-tag">Pertorna does this</span>
+                    </li>
+                    <li>
+                      <div class="well"><span class="forms"><i style="--k: 0"></i><i style="--k: 1"></i><i style="--k: 2"><b>Line 3 of 9</b></i></span></div>
+                      <span class="flow-number">2</span><strong>Fill in the report</strong><span class="flow-tag">Pertorna does this</span>
+                    </li>
+                    <li class="stays">
+                      <div class="well"><span class="report"><small>Expense report<u>, 9 lines</u></small><span>Total</span><b>€ 380.50</b><em>Submit</em></span></div>
+                      <span class="flow-number">3</span><strong>Check and submit</strong><span class="flow-tag">stays with you</span>
+                    </li>
+                  </ol>
+                  <div class="proposal-actions"><span>Is this useful?</span><span class="pill">not useful</span><span class="pill pill-blue">useful</span></div>
+                </div>
+              </div>
+              <div class="stage-frame" data-frame="4">
+                <div class="sheet pane">
+                  <div class="proposal-title">File the expense report</div>
+                  <p class="proposal-meta">ran today at 09:12 as a fixed program, no model used</p>
+                  <ul class="log">
+                    <li class="done"><i></i><span>Read 4 receipts</span><small>Pertorna</small></li>
+                    <li class="done"><i></i><span>Filled in the report</span><small>Pertorna</small></li>
+                    <li class="wait"><i></i><span>Check and submit</span><small>waiting for you</small></li>
+                  </ul>
+                  <p class="sheet-foot">Two steps done for you, the last one stays yours</p>
+                </div>
+              </div>
+            </div>
+            <p class="stage-note">An illustration of each step</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section limits" id="security">
+        <div class="grid">
+          <div class="head">
+            <h2>Hard limits on what the AI can touch and what it can spend.</h2>
+            <p class="lead">We assume an agent can be fooled by a poisoned mail or web page. So nothing rests on the AI behaving: every action goes through one small core that checks it first.</p>
+            <div class="lock-room"><span class="lock-slot" data-pebble-slot="lock" aria-hidden="true">
+              <svg viewBox="0 0 100 124" focusable="false">
+                <defs>
+                  <radialGradient id="lock-glass" cx=".46" cy=".44" r=".78">
+                    <stop offset="0" stop-color="#62c0f1" /><stop offset=".38" stop-color="#5fb9f0" /><stop offset=".72" stop-color="#3a74e7" /><stop offset="1" stop-color="#5a78dc" />
+                  </radialGradient>
+                  <radialGradient id="lock-shine" cx=".32" cy=".26" r=".55" gradientTransform="translate(0 .26) scale(1 .82) translate(0 -.26)">
+                    <stop offset="0" stop-color="#fff" stop-opacity=".9" /><stop offset=".62" stop-color="#fff" stop-opacity="0" />
+                  </radialGradient>
+                  <filter id="lock-depth" x="-45%" y="-40%" width="190%" height="180%" color-interpolation-filters="sRGB">
+                    <feGaussianBlur in="SourceAlpha" stdDeviation="8" result="halo" />
+                    <feFlood flood-color="#4da8dc" flood-opacity=".34" /><feComposite in2="halo" operator="in" result="glow" />
+                    <feComponentTransfer in="SourceAlpha" result="outside"><feFuncA type="table" tableValues="1 0" /></feComponentTransfer>
+                    <feOffset in="outside" dy="-9" /><feGaussianBlur stdDeviation="8" result="below" />
+                    <feFlood flood-color="#0a1e50" flood-opacity=".55" /><feComposite in2="below" operator="in" /><feComposite in2="SourceAlpha" operator="in" result="dark" />
+                    <feOffset in="outside" dy="2.6" /><feGaussianBlur stdDeviation="2.2" result="above" />
+                    <feFlood flood-color="#fff" flood-opacity=".7" /><feComposite in2="above" operator="in" /><feComposite in2="SourceAlpha" operator="in" result="light" />
+                    <feMerge><feMergeNode in="glow" /><feMergeNode in="SourceGraphic" /><feMergeNode in="dark" /><feMergeNode in="light" /></feMerge>
+                  </filter>
+                </defs>
+                <g filter="url(#lock-depth)" fill-rule="evenodd">
+                  <path fill="url(#lock-glass)" d="M20 50V36a30 30 0 0 1 60 0v14a14 14 0 0 1 14 14v42a14 14 0 0 1-14 14H20a14 14 0 0 1-14-14V64a14 14 0 0 1 14-14ZM33 50V36a17 17 0 0 1 34 0v14Z" />
+                  <path fill="url(#lock-shine)" d="M20 50V36a30 30 0 0 1 60 0v14a14 14 0 0 1 14 14v42a14 14 0 0 1-14 14H20a14 14 0 0 1-14-14V64a14 14 0 0 1 14-14ZM33 50V36a17 17 0 0 1 34 0v14Z" />
+                </g>
+                <path class="lock-key" d="M50 71.5a7.5 7.5 0 0 1 4.3 13.65L55.6 97a2 2 0 0 1-2 2.2h-7.2a2 2 0 0 1-2-2.2l1.3-11.85A7.5 7.5 0 0 1 50 71.5Z" />
+              </svg>
+            </span></div>
+          </div>
+          <dl class="rules">
+            <div><dt>A small blast radius</dt><dd>Agents hold no passwords, no keys and no data of their own. They can only ask the core for an action, and each action needs an explicit, narrow right, such as "read mail, this mailbox only". If an agent is tricked, the damage stops at that one right, and everything it did is in a log that cannot be rewritten.</dd></div>
+            <div><dt>Predictable costs</dt><dd>An approved routine is a fixed program and uses no AI wherever the work is predictable. Where a step does need a model, the call is reserved against a budget before it starts and cannot exceed it, however many agents run at once. No surprise bills.</dd></div>
+            <div><dt>No approval by persuasion</dt><dd>An automation can only use what your setup already allows, so saying yes to one grants nothing new. Widening the setup takes your passkey, confirming a change you are shown. A text claiming that you agreed grants nothing, and there is no admin password that could.</dd></div>
+            <div><dt>Stored on your Mac, not with us</dt><dd>Observation, storage and execution happen on your own machine, in an encrypted database we cannot reach. Only the AI model can run elsewhere: your company decides where, and Pertorna tells you before you approve.</dd></div>
+            <div><dt>What this does not cover</dt><dd>A Mac that is already compromised, and what a model provider does with the content it is sent. The first is your IT's ground, the second your contract's.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section sides" id="sides">
+        <div class="head">
+          <h2>Bought by the company. Owned by the person using it.</h2>
+          <p class="lead">A company rolls Pertorna out and its IT sets the frame. Inside that frame, Pertorna works for the employee and for nobody else.</p>
+        </div>
+        <div class="duo">
+          <span class="pebble pebble-back" data-pebble-slot="back" aria-hidden="true"></span>
+          <article class="side pane" data-lean>
+            <h3>If you do the work</h3>
+            <dl>
+              <div><dt>Nothing to learn.</dt><dd>No chat window, no prompting, no workflow builder, no training. A small glass pebble appears in the corner of your screen when Pertorna has found something. Then it is one card and one click.</dd></div>
+              <div><dt>It speaks up rarely.</dt><dd>A routine has to show on three different days before you hear of it, and a week without a card is a good week if nothing was worth saying. When a card does come, it marks the cases that did not fit and lists what it is still unsure about.</dd></div>
+              <div><dt>Yours, not your employer's.</dt><dd>What Pertorna observes and learns is stored in an encrypted database on your own Mac, with the key in your keychain. Today there is no manager view, no ranking and no report, to your company or to us.</dd></div>
+              <div><dt>In your hands.</dt><dd>The menu bar shows whether Pertorna is recording. Pause it for two hours or until tomorrow, or stop it. You can look up what it did and what a model was shown, and delete the journal of your activity, which keeps nothing longer than thirty days anyway.</dd></div>
+            </dl>
+          </article>
+          <article class="side pane" data-lean>
+            <h3>If you roll it out</h3>
+            <dl>
+              <div><dt>Your IT sets the frame.</dt><dd>One configuration file, worked out with IT and data protection, names the sources, the models and the rights. Each employee confirms it with a single tap of their passkey, and again for every new version.</dd></div>
+              <div><dt>Works with your stack.</dt><dd>Pertorna sits on top of the tools people already use, the mail, the browser, the spreadsheets and the apps of your trade, and gets more out of them. Nothing to replace and nothing to migrate.</dd></div>
+              <div><dt>No project to start.</dt><dd>No process workshops and no rollout plan, and nobody has to map a process first. It starts with a few people and a few routines, and the cost grows only as the use does.</dd></div>
+              <div><dt>An answer for the works council.</dt><dd>Today nothing person-related reaches the employer: no manager view, no ranking, no report. A technical description is available now, and a data protection package prepared with a lawyer follows before the first company pilot.</dd></div>
+            </dl>
+          </article>
+        </div>
+      </section>
+
+      <section class="section status" id="status">
+        <div class="grid">
+          <div class="head">
+            <h2>A working core, and an honest list of what is not there yet.</h2>
+            <p class="lead">Pertorna is early. It has been in development since August 2026, runs on the developer's Mac and has not been deployed at a customer. This is what stands behind each word on this page.</p>
+          </div>
+          <ol class="track">
+            <li>
+              <h3><span class="state state-now">works today</span></h3>
+              <ul>
+                <li>The security core. Every action needs an explicit right, every model call a reserved budget, every new right a passkey, and all of it lands in a log that cannot be rewritten. The project carries more than 4,500 automated tests, including ones written to attack this core.</li>
+                <li>Observation, where it was allowed: Safari, Apple Mail, Calendar, text and Office files, the allowed apps and their windows, read as text.</li>
+                <li>The journal of what happened where, kept on the Mac, and a pattern finder that pulls out what comes back across days.</li>
+                <li>The Mac app: the pebble, the proposal card, a menu bar item to pause or stop it and a guided setup. It is signed, notarised by Apple and updates itself.</li>
+                <li>Fixed automations that run on a schedule or on an event, without AI.</li>
+              </ul>
+            </li>
+            <li>
+              <h3><span class="state state-dev">in development</span></h3>
+              <ul>
+                <li>Recognising recurring work reliably. In test runs on a simulated working week with two routines hidden in it, Pertorna finds the daily one and writes its card unaided. On a week of someone's actual work it is not dependable yet.</li>
+                <li>Discovery with a model that runs on the Mac itself. Today the investigation needs a stronger model from a provider; the ones that fit on a laptop are not there yet.</li>
+                <li>The first test users, from January 2027: people who let Pertorna watch on their own Mac and tell us whether what it finds is useful.</li>
+              </ul>
+            </li>
+            <li>
+              <h3><span class="state state-next">next, with pilots</span></h3>
+              <ul>
+                <li>Building the automation from what was observed and trying it on past cases before it is offered.</li>
+                <li>A data protection package for companies: a template impact assessment, a data processing agreement and a guide for the works council.</li>
+                <li>Deleting single things Pertorna has learned, not only the journal or everything at once.</li>
+              </ul>
+            </li>
+            <li>
+              <h3><span class="state state-next">later</span></h3>
+              <ul>
+                <li>Routines that repair themselves when an app changes, without changing what they do or what they may touch.</li>
+                <li>More sources, PDFs among them.</li>
+                <li>A Windows version: today Pertorna needs a Mac with Apple silicon.</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section team" id="team">
+        <div class="head">
+          <h2>We met the same gap from two sides.</h2>
+        </div>
+        <div class="duo">
+          <figure class="founder">
+            <blockquote>I have worked with many very capable people who had the best AI tools at hand, and I see the same pattern wherever knowledge work happens. Most of the potential goes unused: not because anyone could not do it, but because setting an automation up looks like more effort than the task.</blockquote>
+            <figcaption><span class="pebble founder-mark" data-pebble-slot="pair" aria-hidden="true"></span><span><strong>Fabian Kirschenmann</strong><small>Co-founder, product and engineering</small></span></figcaption>
+          </figure>
+          <figure class="founder">
+            <blockquote>In a start-up I built the automations myself, and they took a lot of manual work away. But every single routine had to be found first and then described step by step.</blockquote>
+            <figcaption><span class="pebble founder-mark" data-pebble-slot="pair" aria-hidden="true"></span><span><strong>Luca Stachowski</strong><small>Co-founder, business</small></span></figcaption>
+          </figure>
+        </div>
+        <p class="team-note">Fabian has been building Pertorna since August 2026, alongside his job as a working student in the IT team of a global strategy consultancy, where he builds AI-supported automations. Luca chairs Campus Konzept, the student consultancy in Stuttgart. We both study Engineering Cybernetics at the University of Stuttgart. Pertorna is built in Stuttgart.</p>
+      </section>
+
+      <section class="section questions" id="questions">
+        <div class="grid">
+          <div class="head">
+            <h2>What people ask first.</h2>
+          </div>
+          <div class="question-wrap">
+            <span class="pebble pebble-back" data-pebble-slot="back" aria-hidden="true"></span>
+            <div class="question-list pane" data-lean>
+              <details name="question"><summary>Is this employee monitoring?<span aria-hidden="true"></span></summary><p>No, Pertorna is built for the person doing the work. Today there is no view for managers, no performance figure, no ranking and no report to the company or to us, and nothing is pooled across colleagues. What it observes and learns is stored on your own Mac.</p></details>
+              <details name="question"><summary>What can Pertorna see, and what never?<span aria-hidden="true"></span></summary><p>Only what was allowed when it was set up: named apps, mailboxes, folders and Safari. It reads the content of an allowed window as text and does not keep the image. It records no keystrokes, no screen video and no network traffic. Password managers, the keychain, sign-in windows and System Settings are excluded in the code itself, so nobody can add them to the list, your IT included.</p></details>
+              <details name="question"><summary>Where does my data go?<span aria-hidden="true"></span></summary><p>Observation, storage and execution happen on your Mac, in an encrypted database that we have no access to. The one thing that can run elsewhere is the AI model, and your company decides where. With a model on the Mac nothing leaves the machine, but today those models are too weak to do the discovery by themselves. With a provider your company trusts, what an agent is working on is sent to that provider, and Pertorna says so before you approve.</p></details>
+              <details name="question"><summary>What do our works council and data protection officer get?<span aria-hidden="true"></span></summary><p>Today, a technical description, in German, of what Pertorna collects, stores and sends, and of its known limits. <a href="mailto:fabian@kirschenmann.eu?subject=Pertorna%3A%20please%20send%20the%20technical%20description">Ask us for it</a>. Before the first company pilot there will also be a data protection package prepared with a lawyer: a template impact assessment, a data processing agreement and a guide for the works council.</p></details>
+              <details name="question"><summary>We already have an AI assistant and an automation tool. What does Pertorna add?<span aria-hidden="true"></span></summary><p>The step before both. An assistant waits to be asked and knows only what you paste into it. A workflow builder or a software robot waits for someone to describe every step. Process mining reads the logs of the big systems, where the big processes are. All of them start with a person who already knows what to automate. Pertorna starts with the routines nobody has written down, and it replaces none of the others.</p></details>
+              <details name="question"><summary>What does it cost?<span aria-hidden="true"></span></summary><p>Test users pay nothing. Companies start with a fixed-price pilot for a small group and move to a subscription per person afterwards; we are settling the prices with the first pilot companies. Running it stays cheap by design: an approved routine is a fixed program that uses no AI wherever the work is predictable, and where a step needs a model, the call is reserved against a budget it cannot exceed.</p></details>
+              <details name="question"><summary>How did Pertorna spot the routine so quickly in the film?<span aria-hidden="true"></span></summary><p>The film starts partway through Luca's week. Pertorna has to see a routine on at least three different days before it has anything worth saying, so do not expect a proposal on day one. The pebble appears when a pattern is solid enough to bring to you.</p></details>
+              <details name="question"><summary>Do we have to change our tools?<span aria-hidden="true"></span></summary><p>No, Pertorna sits on top of what you already use. Today that means Safari, Apple Mail, Calendar, text and Office files and the apps you allow, on a Mac with Apple silicon and macOS 26. Windows is planned.</p></details>
+              <details name="question"><summary>Can I use Pertorna today?<span aria-hidden="true"></span></summary><p>Not as a finished product. Luca's day in the film shows where we are heading; the section <a href="#status">Where we are</a> lists what already works. The first test users start in January 2027 and the first company pilots in spring 2027, so if the problem sounds familiar, <a href="mailto:fabian@kirschenmann.eu?subject=I%27d%20like%20to%20hear%20about%20Pertorna">talk to us</a> now.</p></details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-head">
+          <span class="pebble pebble-large" data-pebble-slot aria-hidden="true"></span>
+          <h2>What would you do with your time back?</h2>
+          <p class="lead">You do not have to be a rocket engineer. There are two ways to start.</p>
+        </div>
+        <div class="asks">
+          <article class="ask pane" data-lean data-glass-dim=".86">
+            <h3>Try it yourself</h3>
+            <p>From January 2027 we take on a small group of test users: people who let Pertorna watch on their own Mac for a few weeks and tell us whether what it finds is useful. It needs Apple silicon and macOS 26, changes nothing in your apps and costs nothing.</p>
+            <a class="button" href="mailto:fabian@kirschenmann.eu?subject=Pertorna%3A%20I%27d%20like%20to%20be%20a%20test%20user&amp;body=Hi%20Fabian%20and%20Luca%2C%0A%0AI%27d%20like%20to%20try%20Pertorna.%0A%0AMy%20Mac%20(model%20and%20macOS%20version)%3A%20%0AWhat%20my%20work%20looks%20like%20on%20a%20normal%20day%3A%20%0AA%20routine%20I%20would%20love%20to%20lose%3A%20%0A">Become a test user</a>
+          </article>
+          <article class="ask pane" data-lean data-glass-dim=".86">
+            <h3>Run a pilot</h3>
+            <p>For companies, from spring 2027: five to fifteen people at a fixed price, one configuration agreed with your IT and data protection, and the first automations built together with you. We are looking for the first pilot companies now.</p>
+            <a class="button button-quiet" href="mailto:fabian@kirschenmann.eu?subject=Pertorna%3A%20a%20pilot%20in%20our%20company&amp;body=Hi%20Fabian%20and%20Luca%2C%0A%0AWe%20are%20interested%20in%20a%20Pertorna%20pilot.%0A%0ACompany%20and%20my%20role%3A%20%0AHow%20many%20people%20work%20on%20a%20Mac%3A%20%0AThe%20routine%20work%20we%20would%20like%20to%20get%20rid%20of%3A%20%0A">Talk about a pilot</a>
+          </article>
+        </div>
+        <a class="contact-email" href="mailto:fabian@kirschenmann.eu">fabian@kirschenmann.eu</a>
+      </section>
+    </main>
+    <span class="pebble-home" aria-hidden="true"></span>
+    <a class="pebble-dock" href="#contact" aria-label="Let's talk about Pertorna"><span class="pebble-dock-label glass" aria-hidden="true">Let's talk</span><span class="pebble" aria-hidden="true"></span><span class="pebble pebble-back" aria-hidden="true"></span></a>
+    <footer class="site-footer">
+      <div class="footer-row">
+        <a class="wordmark" href="#" aria-label="Pertorna, back to the top"><span class="pebble" aria-hidden="true"></span>Pertorna</a>
+        <span>For the work you actually came to do.</span>
+        <span class="footer-legal"><span>© 2026 Pertorna</span><span>No cookies, no tracking</span><a href="third-party-notices.txt">Notices</a></span>
+      </div>
+    </footer>
+    <noscript><style>.scene-wrap,.film-player{display:none}</style></noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

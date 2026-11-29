@@ -1,0 +1,5 @@
+node_modules/
+dist/
+onefile/
+test-results/
+.DS_Store
