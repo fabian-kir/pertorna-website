@@ -475,7 +475,7 @@ main { position: relative; z-index: 2; overflow-x: clip; }
 .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 26px calc(var(--bar) + 16px) 40px 0; }
 .site-footer .wordmark { font-size: 17px; color: var(--ink); }
 .site-footer a:not(.wordmark):hover { color: var(--ink); }
-.footer-legal { display: flex; gap: 22px; }
+.footer-legal { display: flex; flex-wrap: wrap; gap: 6px 22px; }
 
 @media (min-width: 901px) {
   .why .head { grid-column: 1 / span 6; }

@@ -18,7 +18,19 @@ Open `http://127.0.0.1:4173/`. `npm run build` creates the static site in `dist/
 `npm run onefile` ([`onefile.mjs`](onefile.mjs)) writes `onefile/pertorna.html`: the whole
 site as one file of about 1 MB, with the stylesheet, all script including the film, the typeface, the
 icon and the third-party notices inside it. It opens from a folder by a double click and asks the
-network for nothing; the folder is not tracked.
+network for nothing; the folder is not tracked. Beside it the command copies `impressum.html` and
+`datenschutz.html` from `public/`; they link back to `index.html`, so a folder handed on as a
+site needs `pertorna.html` renamed to `index.html`.
+
+## Impressum and privacy policy
+
+[`public/impressum.html`](public/impressum.html) (the Impressum under § 5 DDG) and
+[`public/datenschutz.html`](public/datenschutz.html) (the privacy policy, which names GitHub
+Pages as the host) are pages of their own, German first with an English version below, linked
+from the footer. Each is self-contained: its styles are inline and it fetches no font, script or
+picture. Vite copies them to the site's root unchanged, so every link in them is relative
+(`index.html`, `impressum.html`, `datenschutz.html`) and works under `/pertorna-website/` as well
+as on a domain of its own.
 
 ## Publishing
 

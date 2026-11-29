@@ -45,4 +45,7 @@ const left = [...html.matchAll(/(?:src|href)="(\/[^"/][^"]*)"/g)].map(match => m
 if (left.length) throw new Error(`still points at files beside it: ${left.join(', ')}`);
 await mkdir(new URL('.', target), { recursive: true });
 await writeFile(target, html);
+// The Impressum and the privacy policy are pages of their own, copied beside it as they are. They
+// link back to `index.html`, the name the page has on GitHub Pages: rename `pertorna.html` to match.
+for (const legal of ['impressum.html', 'datenschutz.html']) await writeFile(new URL(`onefile/${legal}`, here), await readFile(new URL(`public/${legal}`, here)));
 console.log(`${fileURLToPath(target)}  ${(Buffer.byteLength(html) / 1e6).toFixed(2)} MB`);
